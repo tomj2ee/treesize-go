@@ -3,6 +3,16 @@
 基于 **Go + Wails3 + React(TS) + Ant Design** 的 DuckDisk 风格磁盘空间分析工具。
 把所有数据整合进一张「信息密集型」树状表格：每一行同时展示**逻辑大小 (Size)、磁盘实际占用 (Allocated Space)、占父目录百分比 (Parent %)、递归项目数 (Item Counts)**，并附带**文件类型统计**与**全球最大文件 (Top-K)**，可快速排序对比、定位空间占用大户。
 
+## 截图
+
+![主界面](imgs/1.png)
+
+![类型统计与边栏](imgs/2.png)
+
+![文件类型分组环形图](imgs/3.png)
+
+![最大文件 Top-K](imgs/6.png)
+
 ## 功能
 
 - **树形表格主视图**（antd Table，懒加载展开）
