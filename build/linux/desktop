@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Name=My Product
+Comment=A treesize-go application
+# The Exec line includes %u to pass the URL to the application
+Exec=/usr/local/bin/treesize-go.exe %u
+Terminal=false
+Type=Application
+Icon=treesize-go.exe
+Categories=Utility;
+StartupWMClass=treesize-go.exe
+
+ 

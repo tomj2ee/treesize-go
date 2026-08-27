@@ -1,0 +1,15 @@
+{
+	"fixed": {
+		"file_version": "0.1.0"
+	},
+	"info": {
+		"0000": {
+			"ProductVersion": "0.1.0",
+			"CompanyName": "sun",
+			"FileDescription": "A treesize-go application",
+			"LegalCopyright": "© 2026, sun",
+			"ProductName": "sun",
+			"Comments": "treesize go"
+		}
+	}
+}

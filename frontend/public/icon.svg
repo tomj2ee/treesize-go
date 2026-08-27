@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="TreeSize Go">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#19c98e"/>
+      <stop offset="0.55" stop-color="#00a86a"/>
+      <stop offset="1" stop-color="#00794c"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sheen" cx="0.32" cy="0.18" r="0.9" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.13"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#0b7d52"/>
+      <stop offset="1" stop-color="#1cb486"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-40%" y="-40%" width="180%" height="200%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#003a27" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#glass)"/>
+  <rect width="512" height="512" rx="112" fill="url(#sheen)"/>
+
+  <!-- 白色文件夹卡片 -->
+  <g filter="url(#cardShadow)">
+    <rect x="146" y="230" width="236" height="46" fill="#ffffff"/>
+    <rect x="156" y="230" width="132" height="38" rx="13" fill="#ffffff"/>
+    <rect x="146" y="254" width="236" height="138" rx="18" fill="#ffffff"/>
+  </g>
+
+  <!-- 三根递增的数据柱：占用空间从小到大，一眼揪出大户 -->
+  <g fill="url(#bar)">
+    <rect x="170" y="300" width="40" height="60" rx="20"/>
+    <rect x="258" y="282" width="40" height="78" rx="20"/>
+    <rect x="346" y="258" width="40" height="102" rx="20"/>
+  </g>
+  <rect x="170" y="352" width="216" height="6" rx="3" fill="#e0f2ea"/>
+</svg>

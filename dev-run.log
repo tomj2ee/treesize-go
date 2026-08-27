@@ -1,0 +1,2 @@
+[2m5:40PM[0m [91mERR[0m blocking process failed [2mexec=[0m"wails3 build DEV=true" [2merr=[0m"exec: \"cmd\": executable file not found in %PATH%"
+[30;101m[30;101m  ERROR  [0m[0m [91m[91mstarting processes: exec: "cmd": executable file not found in %PATH%[0m[0m
